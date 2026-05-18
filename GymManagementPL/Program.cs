@@ -94,6 +94,8 @@ namespace GymManagementPL
                 .WithStaticAssets();
             #endregion
 
+            // Run the application
+
             app.Run();
         }
     }
